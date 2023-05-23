@@ -120,3 +120,46 @@ As variáveis em Python podem ser reatribuídas com novos valores a qualquer mom
 `telefone_fixo= None`
 
 `print(telefone_fixo) print(type(telefone_fixo))`
+
+**Exemplo:** 
+
+O código abaixo atribui valores a três variáveis diferentes, "meu_nome", "idade" e "peso", “estudante” e imprime os valores atribuídos na saída.
+
+_Tipos de texto: strings( str ):_
+
+`meu_nome = "Daniel"`
+
+`print(meu_nome)`
+
+_Imprime o valor da variável "meu_nome" ("Daniel")_
+
+* Tipos numéricos: inteiros ( int )
+
+`idade = 35`
+
+`print(idade)`
+
+_Imprime o valor da variável "idade" (35)_
+
+* Tipos numéricos: decimais ( float ):
+
+`peso = 69.8`
+
+`print(peso)`
+
+_Imprime o valor da variável "cidade" (69.8")_
+
+* Tipos lógicos: booleanos ( boll ):
+
+`estudante = True`
+
+`print(estudante)`
+
+_Imprime o valor da variável "estudante" (True: Verdadeiro)_
+
+
+Ao executar esse código em Python, você verá a seguinte saída:
+
+**Daniel, 35, 69.8, True .**
+
+Isso ocorre porque o código atribui os valores **"Daniel", 35 e 69.8, True**  às **variáveis "meu_nome", "idade" e "peso", “estudante”,** respectivamente, e então imprime esses valores na saída utilizando a função **print().**
