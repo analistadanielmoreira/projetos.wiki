@@ -1,5 +1,5 @@
 # **Bem vindo ao meu projeto de aprendizado em Analise de Dados**
-
+*Esse notebook é um projeto pessoal que estou criando para acompanhar e divulgar o que estou aprendendo no curso Análise de Dados da EBAC.*
 ## Perfil do profissional de Análise de Dados
 
 O perfil profissional do analista de dados é caracterizado por uma combinação de habilidades técnicas, conhecimento analítico e competências de comunicação. Aqui estão alguns aspectos-chave que compõem o perfil de um analista de dados:
