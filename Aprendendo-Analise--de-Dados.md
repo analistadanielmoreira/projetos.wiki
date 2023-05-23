@@ -50,3 +50,73 @@ Ao atribuir um valor a uma variável em Python, não é necessário declarar exp
 *idade = 25  # variável "idade" recebe o valor 25*
 
 *altura = 1.75  # variável "altura" recebe o valor 1.7*
+
+**Nesse exemplo, "nome", "idade" e "altura" são os nomes das variáveis, e "João", 25 e 1.75 são os valores atribuídos a elas.
+
+As variáveis em Python podem ser reatribuídas com novos valores a qualquer momento. Por exemplo:**
+*idade = 30  # reatribuição da variável "idade" com o valor 30*
+
+**Além disso, as variáveis podem ser usadas em expressões para realizar cálculos ou manipular os dados armazenados nelas. Por exemplo:**
+*idade_em_2023 = idade + 2  # a variável "idade_em_2023" recebe o valor da expressão "idade + 2"*
+
+**Em Python, também é possível atribuir diferentes tipos de dados a uma variável ao longo da execução do programa. Por exemplo, uma variável pode inicialmente armazenar um valor numérico e depois ser reatribuída para armazenar uma string.**
+
+**É importante observar que, ao utilizar variáveis em Python, é necessário seguir as regras de nomenclatura, como evitar caracteres especiais e espaços, começar com uma letra ou underscore, e não utilizar palavras reservadas da linguagem como nomes de variáveis.**
+
+**Desvende as variáveis**
+
+**1. Definição**
+
+*Mecanismo de armazenamento volátil de dados, ou seja, dados salvos em pedacinhos da memória RAM do sistema computacional em uso (notebook, mobile, console de videogame, smartwatch etc.).*
+
+`idade = 30`
+
+`print(idade)`
+
+ `idade = 27 `
+
+`print(idade) `
+
+`nome = "andré"`
+
+`print(nome)`
+
+
+**2. Tipos nativos**
+
+**Tipos numéricos: inteiros ( int ) e decimais ( float ):**
+
+`preco = 1000`
+
+`tipo_preco = type(preco)`
+
+`print(preco) print(tipo_preco)`
+
+`juros = 0.05`
+
+`tipo_juros= type(juros)`
+
+`print(juros) print(tipo_juros)`
+
+**Tipos de texto: strings( str ):**
+
+`primeiro_nome = "André"`
+
+`print(primeiro_nome) print(type(primeiro_nome))`
+
+`pais = 'Brasil'`
+
+`print(pais) print(type(pais))`
+
+**Tipos lógicos: booleanos ( boll ):**
+
+`usuario_maior_de_idade= True`
+
+`print(usuario_maior_de_idade) print(type(usuario_maior_de_idade))`
+
+
+**Tipo vazio( NoneType ):**
+
+`telefone_fixo= None`
+
+`print(telefone_fixo) print(type(telefone_fixo))`
